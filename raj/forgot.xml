@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="forgot.xml"?>
+<web-app xmlns="http://java.sun.com/xml/ns/javaee" version="3.0">
+<servlet>
+<servlet-name>forgot</servlet-name>
+<servlet-class>com.example.forgot</servlet-class>
+</servlet>
+<servlet-mapping>
+<servlet-name>forgot</servlet-name>
+<url-pattern>forgot</url-pattern>
+</servlet-mapping>
+<servlet>
+<servlet-name>reset</servlet-name>
+<servlet-class>com.example.reset</servlet-class>
+</servlet>
+<servlet-mapping>
+<servlet-name>reset</servlet-name>
+<url-pattern>reset</url-pattern>
+</servlet-mapping>
+<dependency>
+    <groupId>com.mysql</groupId>
+    <artifactId>mysql-connector-j</artifactId>
+    <version>8.4.0</version>
+    <dependency>
+    <groupId>org.springframework.boot</groupId>
+    <artifactId>spring-boot-starter-web</artifactId>
+</dependency>
+</dependency>
+<welcom-file-list>
+<welcome-file>forgot.html</welcome-file>
+</welcom-file-list>
+</web-app>

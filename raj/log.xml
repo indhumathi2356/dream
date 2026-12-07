@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="log.xml"?>
+<web-app xmlns="http://java.sun.com/xml/ns/javaee" version="3.0">
+<servlet>
+<servlet-name>log</servlet-name>
+<servlet-class>com.example.raj.log</servlet-class>
+</servlet>
+<servlet-mapping>
+<servlet-name>log</servlet-name>
+<url-pattern>/log</url-pattern>
+</servlet-mapping>
+<dependency>
+    <groupId>com.mysql</groupId>
+    <artifactId>mysql-connector-jar</artifactId>
+    <version>8.4.0</version>
+</dependency>
+<dependency>
+    <groupId>org.springframework.boot</groupId>
+    <artifactId>spring-boot-starter-web</artifactId>
+</dependency>
+<welcom-file-list>
+<welcome-file>login.html</welcome-file>
+</welcom-file-list>
+</web-app>

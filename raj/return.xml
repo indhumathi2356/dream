@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="return.xml"?>
+<web-app xmlns="http://java.sun.com/xml/ns/javaee" version="3.0">
+<servlet>
+<servlet-name>exchange</servlet-name>
+<servlet-class>com.example.exchange</servlet-class>
+</servlet>
+<servlet-mapping>
+<servlet-name>exchange</servlet-name>
+<url-pattern>exchange</url-pattern>
+</servlet-mapping>
+<dependency>
+    <groupId>com.mysql</groupId>
+    <artifactId>mysql-connector-j</artifactId>
+    <version>8.4.0</version>
+</dependency>
+<dependency>
+    <groupId>org.springframework.boot</groupId>
+    <artifactId>spring-boot-starter-web</artifactId>
+</dependency>
+<welcom-file-list>
+<welcome-file>exchange.html</welcome-file>
+</welcom-file-list>
+</web-app>
